@@ -1,0 +1,3 @@
+Total Records: 6
+Missing Values: {'CustomerID': 0, 'Name': 1, 'Age': 0, 'Email': 1, 'Salary': 0}
+Duplicates: 0
